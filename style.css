@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #202020;
+  color: white;
+}
+
+#container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#palette {
+  width: 250px;
+  background: #2a2a2a;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+#parts .part {
+  background: #444;
+  padding: 6px;
+  margin: 4px 0;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+#parts .part:hover {
+  background: #666;
+}
+
+#viewport {
+  flex: 1;
+}
